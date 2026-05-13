@@ -1,6 +1,6 @@
 ##In this project I use python version 3.10.11 and windows system
 
-##You can download python 3.10.11 in the file and use venv version in powershell input:
+##You should use python 3.10.11 or use venv 3.10.11 version in powershell input:
 
         Set-ExecutionPolicy -Scope CurrentUser RemoteSigned
 
